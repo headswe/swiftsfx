@@ -18,6 +18,8 @@ private _endPos = (_position vectorAdd (_directionVector vectorMultiply 4)) vect
 private _intersects = lineIntersectsSurfaces [_position, _endPos, _target, _shooter, true, 1];
 if (_intersects isEqualTo []) exitWith {};
 (_intersects # 0) params ["_intersectPos", "_surfaceNormal", "_intersectobject", "_parentobject"];
+// splatters don't follow moving objects, they would be left floating behind units and vehicles
+if (_parentobject isKindOf "AllVehicles" || {_intersectobject isKindOf "AllVehicles"}) exitWith {};
 
 // if the surface normal points away, flip it. This happens in weird places like the stratis pier
 if (_surfaceNormal vectorDotProduct (_endPos vectorDiff _position) > 0) then {

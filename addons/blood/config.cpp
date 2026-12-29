@@ -20,7 +20,7 @@ class Extended_HitPart_EventHandlers
     {
         class GVAR(HitPart)
         {
-            hitPart = QUOTE(_this call FUNC(onHit));
+            hitPart = QUOTE(call FUNC(onHit));
         };
     };
 };

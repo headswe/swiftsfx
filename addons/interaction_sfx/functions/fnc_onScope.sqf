@@ -2,7 +2,7 @@
 params ['_unit', '_view', '_prevView'];
 if (currentWeapon _unit == '' || {!GVAR(IRONSIGHTS_ENABLE)} ||  {isNull cameraOn} || {is3DEN}) exitWith {};
 // only aiming down sights or leaving them, not first/third person switches
-if (_view != 'GUNNER' && {_prevView != 'GUNNER'}) exitWith {};
+if (_view != 'GUNNER' && _prevView != 'GUNNER') exitWith {};
 private _playSound = true;
 if (!isNull objectParent _unit) then {
     private _seats = (fullCrew objectParent _unit) select {(_x#0) == _unit};

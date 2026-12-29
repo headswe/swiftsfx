@@ -31,18 +31,17 @@ if(_hitHead >= 1) then {
 	};
 };
 
-private _targets = [0, -2] select isDedicated;
 if (_hitHead >= 1) then {
-	[_unit, _deathSound, 90, 9, "Head"] remoteExec [QFUNC(playSound), _targets];
+	[QGVAR(playSound), [_unit, _deathSound, 90, 9, "Head"]] call CBA_fnc_globalEvent;
 } else {
-	[_unit, _deathSound, 90] remoteExec [QFUNC(playSound), _targets];
+	[QGVAR(playSound), [_unit, _deathSound, 90]] call CBA_fnc_globalEvent;
 };
 if (isNull _vehicle) then {
 	private _randomFall = selectRandom GVAR(fallsounds);
 	[
 		{
 			if (isNull (_this # 0)) exitWith {};
-			_this remoteExec [QFUNC(playSound), [0, -2] select isDedicated];
+			[QGVAR(playSound), _this] call CBA_fnc_globalEvent;
 		},
 		[_unit, _randomFall, 70],
 		0.7

@@ -7,6 +7,7 @@ _splatter setObjectTexture [0, GVAR(textures) # _textureIndex];
 _splatter setPosASL _posASL;
 _splatter setVectorDirAndUp [_vectorDir, _vectorUp];
 GVAR(splatters) pushBack [_splatter, time];
-if (count GVAR(splatters) > GVAR(MAX)) then {
+// more than one can be over the limit when the setting was lowered mid-game
+while {count GVAR(splatters) > GVAR(MAX)} do {
     deleteVehicle ((GVAR(splatters) deleteAt 0) # 0);
 };

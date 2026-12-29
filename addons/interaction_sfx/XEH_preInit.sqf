@@ -12,6 +12,7 @@ GVAR(helmet_hit) = ["bullet_impact_helmet_01_wave","bullet_impact_helmet_02_wave
 
 
 
+[QGVAR(playSound), FUNC(playSound)] call CBA_fnc_addEventHandler;
 ["cameraView", FUNC(onScope)] call CBA_fnc_addPlayerEventHandler;
 
 [QGVAR(ENABLE), "CHECKBOX", ["Enable death and hit sounds", ""], ["SwiftSFX", "Sounds"], true] call CBA_fnc_addSetting;

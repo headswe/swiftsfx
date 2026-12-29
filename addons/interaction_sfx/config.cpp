@@ -19,13 +19,18 @@ class Extended_PreInit_EventHandlers {
         init = QUOTE(call COMPILE_FILE(XEH_preInit));
     };
 };
+class Extended_PreStart_EventHandlers {
+    class ADDON {
+        init = QUOTE(call COMPILE_FILE(XEH_preStart));
+    };
+};
 class Extended_Killed_EventHandlers
 {
     class CAManBase
     {
         class GVAR(KILLED)
         {
-            killed = QUOTE(_this call FUNC(onKilled));         
+            killed = QUOTE(call FUNC(onKilled));
         };
     };
 };
@@ -35,7 +40,7 @@ class Extended_HitPart_EventHandlers
 	{
 		class GVAR(HitPart)
 		{
-            hitPart = QUOTE(_this call FUNC(onHit));
+            hitPart = QUOTE(call FUNC(onHit));
 		};
 	};
 };
