@@ -295,101 +295,68 @@
         };
         titles[]={};
     };
-    class stealh_scream1
+    class stealth_death_1
     {
-        name="stealh_scream1";
+        name="stealth_death_1";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream1.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\stealth_death_1.wav",
+            1,
             1
         };
         titles[]={};
     };
-    class stealh_scream2
+    class stealth_death_2
     {
-        name="stealh_scream2";
+        name="stealth_death_2";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream2.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\stealth_death_2.wav",
+            1,
             1
         };
         titles[]={};
     };
-    class stealh_scream3
+    class stealth_death_3
     {
-        name="stealh_scream3";
+        name="stealth_death_3";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream3.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\stealth_death_3.wav",
+            1,
             1
         };
         titles[]={};
     };
-    class stealh_scream4
+    class stealth_death_4
     {
-        name="stealh_scream4";
+        name="stealth_death_4";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream4.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\stealth_death_4.wav",
+            1,
             1
         };
         titles[]={};
     };
-    class stealh_scream5
+    class stealth_death_5
     {
-        name="stealh_scream5";
+        name="stealth_death_5";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream5.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\stealth_death_5.wav",
+            1,
             1
         };
         titles[]={};
     };
-    class stealh_scream6
+    class stealth_death_6
     {
-        name="stealh_scream6";
+        name="stealth_death_6";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream6.ogg",
-            1.1220185,
-            1
-        };
-        titles[]={};
-    };
-    class stealh_scream7
-    {
-        name="stealh_scream7";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream7.wav",
-            1.4125376,
-            1
-        };
-        titles[]={};
-    };
-    class stealh_scream8
-    {
-        name="stealh_scream8";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream8.wav",
-            1.4125376,
-            1
-        };
-        titles[]={};
-    };
-    class stealh_scream9
-    {
-        name="stealh_scream9";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream9.wav",
-            1.4125376,
+            "x\swift\addons\interaction_sfx\data\sounds\death\stealth_death_6.wav",
+            1,
             1
         };
         titles[]={};
