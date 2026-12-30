@@ -75,123 +75,35 @@
         };
         titles[]={};
     };
-    class dob_scream_1
+    class suffocation_1
     {
-        name="dob_scream_1";
+        name="suffocation_1";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_1.ogg",
-            1.9952624,
+            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_1.wav",
+            1.4125376,
             1
         };
         titles[]={};
     };
-    class dob_scream_2
+    class suffocation_2
     {
-        name="dob_scream_2";
+        name="suffocation_2";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_2.ogg",
-            1.9952624,
+            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_2.wav",
+            1.4125376,
             1
         };
         titles[]={};
     };
-    class dob_scream_3
+    class suffocation_3
     {
-        name="dob_scream_3";
+        name="suffocation_3";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_3.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_4
-    {
-        name="dob_scream_4";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_4.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_5
-    {
-        name="dob_scream_5";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_5.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_6
-    {
-        name="dob_scream_6";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_6.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_7
-    {
-        name="dob_scream_7";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_7.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_8
-    {
-        name="dob_scream_8";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_8.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_9
-    {
-        name="dob_scream_9";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_9.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_10
-    {
-        name="dob_scream_10";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_10.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class dob_scream_11
-    {
-        name="dob_scream_11";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\dob_scream_11.ogg",
-            1.9952624,
+            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_3.wav",
+            1.4125376,
             1
         };
         titles[]={};
@@ -201,8 +113,8 @@
         name="suffocation_4";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_4.ogg",
-            1.9952624,
+            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_4.wav",
+            1.4125376,
             1
         };
         titles[]={};
@@ -212,8 +124,8 @@
         name="suffocation_5";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_5.ogg",
-            1.9952624,
+            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_5.wav",
+            1.4125376,
             1
         };
         titles[]={};
@@ -223,41 +135,8 @@
         name="suffocation_6";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_6.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class suffocation_7
-    {
-        name="suffocation_7";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_7.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class suffocation_8
-    {
-        name="suffocation_8";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_8.ogg",
-            1.9952624,
-            1
-        };
-        titles[]={};
-    };
-    class suffocation_9
-    {
-        name="suffocation_9";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_9.ogg",
-            1.9952624,
+            "x\swift\addons\interaction_sfx\data\sounds\death\suffocation_6.wav",
+            1.4125376,
             1
         };
         titles[]={};

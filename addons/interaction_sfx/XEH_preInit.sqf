@@ -4,7 +4,7 @@
 GVAR(ENABLE) = true;
 GVAR(IRONSIGHTS_ENABLE) = true;
 GVAR(fallsounds) = ["body_fall_01_wave","body_fall_02_wave","body_fall_03_wave","body_fall_04_wave"];
-GVAR(suffcationSounds) = ["dob_scream_1","dob_scream_2","dob_scream_3","dob_scream_4","dob_scream_5","dob_scream_6","dob_scream_7","dob_scream_8","dob_scream_9","dob_scream_10","dob_scream_11","stealh_scream4","stealh_scream5","suffocation_4","suffocation_5","suffocation_6","suffocation_7","suffocation_8","suffocation_9"];
+GVAR(suffcationSounds) = ["suffocation_1","suffocation_2","suffocation_3","suffocation_4","suffocation_5","suffocation_6"];
 GVAR(deathSounds) = ["death_1","death_2","death_3","death_4","death_5","death_6","death_7","death_8","death_9","death_10"];
 GVAR(stealthDeathSounds) = ["stealh_scream1","stealh_scream2","stealh_scream3","stealh_scream4","stealh_scream5","stealh_scream6","stealh_scream7","stealh_scream8","stealh_scream9"];
 GVAR(deathSounds_inside) = ["death_Inside_building_1","death_Inside_building_2","death_Inside_building_3","death_Inside_building_4"];
