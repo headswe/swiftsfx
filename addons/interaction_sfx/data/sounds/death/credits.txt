@@ -1,0 +1,5 @@
+bullet_impact_helmet_01_wave.wav, bullet_impact_helmet_02_wave.wav, bullet_impact_helmet_03_wave.wav
+Cut and edited from "S31-15 Shooting gallery; hitting metal targets.wav" by craigsmith
+https://freesound.org/people/craigsmith/sounds/675951/
+CC0
+Original recording digitized by USC Cinema
