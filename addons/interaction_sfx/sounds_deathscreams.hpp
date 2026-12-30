@@ -31,57 +31,13 @@
 		};
 		titles[]={};
 	};
-    class body_impact_01
-    {
-        name="body_impact_01";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\body_impact_01.wav",
-            1.7782794,
-            1
-        };
-        titles[]={};
-    };
-    class body_impact_02
-    {
-        name="body_impact_02";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\body_impact_02.wav",
-            1.7782794,
-            1
-        };
-        titles[]={};
-    };
-    class body_impact_03
-    {
-        name="body_impact_03";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\body_impact_03.wav",
-            1.7782794,
-            1
-        };
-        titles[]={};
-    };
-    class body_impact_04
-    {
-        name="body_impact_04";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\body_impact_04.wav",
-            1.7782794,
-            1
-        };
-        titles[]={};
-    };
-        class body_fall_01_wave
+    class body_fall_01_wave
     {
         name="body_fall_01_wave";
         sound[]=
         {
             "x\swift\addons\interaction_sfx\data\sounds\death\body_fall_01_wave.wav",
-            1.5848932,
+            1.7782794,
             1
         };
         titles[]={};
@@ -92,7 +48,7 @@
         sound[]=
         {
             "x\swift\addons\interaction_sfx\data\sounds\death\body_fall_02_wave.wav",
-            1.5848932,
+            1.7782794,
             1
         };
         titles[]={};
@@ -103,7 +59,7 @@
         sound[]=
         {
             "x\swift\addons\interaction_sfx\data\sounds\death\body_fall_03_wave.wav",
-            1.5848932,
+            1.7782794,
             1
         };
         titles[]={};
@@ -114,7 +70,7 @@
         sound[]=
         {
             "x\swift\addons\interaction_sfx\data\sounds\death\body_fall_04_wave.wav",
-            1.5848932,
+            1.7782794,
             1
         };
         titles[]={};
