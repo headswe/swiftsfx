@@ -267,8 +267,8 @@
         name="death_1";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_1.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_1.wav",
+            1,
             1
         };
         titles[]={};
@@ -278,8 +278,8 @@
         name="death_2";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_2.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_2.wav",
+            1,
             1
         };
         titles[]={};
@@ -289,8 +289,8 @@
         name="death_3";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_3.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_3.wav",
+            1,
             1
         };
         titles[]={};
@@ -301,7 +301,7 @@
         sound[]=
         {
             "x\swift\addons\interaction_sfx\data\sounds\death\death_4.wav",
-            1.1220185,
+            1,
             1
         };
         titles[]={};
@@ -311,8 +311,8 @@
         name="death_5";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_5.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_5.wav",
+            1,
             1
         };
         titles[]={};
@@ -322,8 +322,8 @@
         name="death_6";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_6.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_6.wav",
+            1,
             1
         };
         titles[]={};
@@ -333,8 +333,8 @@
         name="death_7";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_7.ogg",
-            1.1220185,
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_7.wav",
+            1,
             1
         };
         titles[]={};
@@ -344,7 +344,7 @@
         name="death_8";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_8.ogg",
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_8.wav",
             1,
             1
         };
@@ -372,167 +372,46 @@
         };
         titles[]={};
     };
-    class death_11
+    class death_Inside_building_1
     {
-        name="death_11";
+        name="death_Inside_building_1";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_11.wav",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_12
-    {
-        name="death_12";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_12.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_13
-    {
-        name="death_13";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_13.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_14
-    {
-        name="death_14";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_14.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_15
-    {
-        name="death_15";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_15.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_16
-    {
-        name="death_16";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_16.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_17
-    {
-        name="death_17";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_17.ogg",
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_1.wav",
             1.4125376,
             1
         };
         titles[]={};
     };
-    class death_18
+    class death_Inside_building_2
     {
-        name="death_18";
+        name="death_Inside_building_2";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_18.ogg",
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_2.wav",
             1.4125376,
             1
         };
         titles[]={};
     };
-    class death_19
+    class death_Inside_building_3
     {
-        name="death_19";
+        name="death_Inside_building_3";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_19.ogg",
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_3.wav",
             1.4125376,
             1
         };
         titles[]={};
     };
-    class death_20
+    class death_Inside_building_4
     {
-        name="death_20";
+        name="death_Inside_building_4";
         sound[]=
         {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_20.ogg",
+            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_4.wav",
             1.4125376,
-            1
-        };
-        titles[]={};
-    };
-    class death_21
-    {
-        name="death_21";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_21.ogg",
-            1.4125376,
-            1
-        };
-        titles[]={};
-    };
-    class death_22
-    {
-        name="death_22";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_22.ogg",
-            1.4125376,
-            1
-        };
-        titles[]={};
-    };
-    class death_23
-    {
-        name="death_23";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_23.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_24
-    {
-        name="death_24";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_24.ogg",
-            1,
-            1
-        };
-        titles[]={};
-    };
-    class death_25
-    {
-        name="death_25";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_25.ogg",
-            1,
             1
         };
         titles[]={};
@@ -632,138 +511,6 @@
         {
             "x\swift\addons\interaction_sfx\data\sounds\death\stealh_scream9.wav",
             1.4125376,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_1
-    {
-        name="death_Inside_building_1";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_1.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_2
-    {
-        name="death_Inside_building_2";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_2.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_3
-    {
-        name="death_Inside_building_3";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_3.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_4
-    {
-        name="death_Inside_building_4";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_4.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_5
-    {
-        name="death_Inside_building_5";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_5.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_6
-    {
-        name="death_Inside_building_6";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_6.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_7
-    {
-        name="death_Inside_building_7";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_7.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_8
-    {
-        name="death_Inside_building_8";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_8.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_9
-    {
-        name="death_Inside_building_9";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_9.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_10
-    {
-        name="death_Inside_building_10";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_10.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_11
-    {
-        name="death_Inside_building_11";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_11.ogg",
-            3.9810717,
-            1
-        };
-        titles[]={};
-    };
-    class death_Inside_building_12
-    {
-        name="death_Inside_building_12";
-        sound[]=
-        {
-            "x\swift\addons\interaction_sfx\data\sounds\death\death_Inside_building_12.ogg",
-            3.9810717,
             1
         };
         titles[]={};
