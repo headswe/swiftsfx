@@ -14,8 +14,8 @@ if (!_playSound) exitWith {};
 
 private _sound = '';
 if (_view == 'GUNNER') then {
-    _sound = selectRandom ["weapon_draw_01","weapon_draw_02","weapon_draw_03","ironsight_in_01","ironsight_in_02"];
+    _sound = selectRandom ["ironsight_in_01","ironsight_in_02","ironsight_in_03"];
 } else {
-    _sound = selectRandom ["ironsight_out_01","ironsight_out_02","weapon_holster_01","weapon_holster_02","weapon_holster_03"];
+    _sound = selectRandom ["ironsight_out_01","ironsight_out_02","ironsight_out_03"];
 };
 playSound [_sound, true];
